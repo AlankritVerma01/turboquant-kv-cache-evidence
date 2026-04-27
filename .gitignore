@@ -1,0 +1,12 @@
+# Local/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Optional exports from SVG assets
+*.png
+
+# Large raw benchmark artifacts are intentionally excluded from this repo.
+*.json
+*.jsonl
+

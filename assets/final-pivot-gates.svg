@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Final pivot gates</title>
+  <desc id="desc">A flow diagram showing packed-codebook closure, HFKV quality failure, work-reduction speed-ceiling pass, oracle-quality failure, and the memory capacity pivot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="48%" stop-color="#132235"/>
+      <stop offset="100%" stop-color="#1f2a1e"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="190" fill="#34d399" opacity="0.08"/>
+  <circle cx="80" cy="650" r="220" fill="#f97316" opacity="0.07"/>
+
+  <text x="70" y="78" fill="#f8fafc" font-family="Verdana, Geneva, sans-serif" font-size="42" font-weight="700">Final Pivot Gates</text>
+  <text x="72" y="120" fill="#cbd5e1" font-family="Verdana, Geneva, sans-serif" font-size="21">The path moved only when evidence passed the next gate. It stopped when quality did not.</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="175" width="270" height="150" rx="24" fill="#fff7ed"/>
+    <text x="100" y="218" fill="#7c2d12" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700">Packed-codebook</text>
+    <text x="100" y="250" fill="#431407" font-family="Verdana, Geneva, sans-serif" font-size="15">Fused logits beat eager</text>
+    <text x="100" y="274" fill="#431407" font-family="Verdana, Geneva, sans-serif" font-size="15">but missed dense gate</text>
+    <rect x="100" y="292" width="86" height="24" rx="12" fill="#fed7aa"/>
+    <text x="143" y="310" fill="#9a3412" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" text-anchor="middle">closed</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="465" y="175" width="270" height="150" rx="24" fill="#fef2f2"/>
+    <text x="495" y="218" fill="#991b1b" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700">HFKV int4 K/V</text>
+    <text x="495" y="250" fill="#450a0a" font-family="Verdana, Geneva, sans-serif" font-size="15">Byte gates passed</text>
+    <text x="495" y="274" fill="#450a0a" font-family="Verdana, Geneva, sans-serif" font-size="15">Real-KV quality failed</text>
+    <rect x="495" y="292" width="94" height="24" rx="12" fill="#fecaca"/>
+    <text x="542" y="310" fill="#991b1b" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" text-anchor="middle">no kernel</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="860" y="175" width="270" height="150" rx="24" fill="#ecfdf5"/>
+    <text x="890" y="218" fill="#065f46" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700">Work reduction</text>
+    <text x="890" y="250" fill="#064e3b" font-family="Verdana, Geneva, sans-serif" font-size="15">Qwen speed ceiling passed</text>
+    <text x="890" y="274" fill="#064e3b" font-family="Verdana, Geneva, sans-serif" font-size="15">1.20x to 1.21x at 5%</text>
+    <rect x="890" y="292" width="78" height="24" rx="12" fill="#bbf7d0"/>
+    <text x="929" y="310" fill="#047857" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" text-anchor="middle">pass</text>
+  </g>
+
+  <line x1="350" y1="250" x2="450" y2="250" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="745" y1="250" x2="845" y2="250" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <g filter="url(#cardShadow)">
+    <rect x="270" y="430" width="300" height="160" rx="26" fill="#fef2f2"/>
+    <text x="305" y="474" fill="#991b1b" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="700">Oracle quality</text>
+    <text x="305" y="508" fill="#450a0a" font-family="Verdana, Geneva, sans-serif" font-size="15">0 implementable selectors</text>
+    <text x="305" y="532" fill="#450a0a" font-family="Verdana, Geneva, sans-serif" font-size="15">passed all 4 decode steps</text>
+    <rect x="305" y="552" width="72" height="24" rx="12" fill="#fecaca"/>
+    <text x="341" y="570" fill="#991b1b" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" text-anchor="middle">fail</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="660" y="430" width="300" height="160" rx="26" fill="#eff6ff"/>
+    <text x="695" y="474" fill="#1d4ed8" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="700">Current honest path</text>
+    <text x="695" y="508" fill="#1e3a8a" font-family="Verdana, Geneva, sans-serif" font-size="15">Memory and capacity track</text>
+    <text x="695" y="532" fill="#1e3a8a" font-family="Verdana, Geneva, sans-serif" font-size="15">Scored separately from latency</text>
+    <rect x="695" y="552" width="98" height="24" rx="12" fill="#bfdbfe"/>
+    <text x="744" y="570" fill="#1d4ed8" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" text-anchor="middle">next track</text>
+  </g>
+
+  <path d="M 995 335 C 995 390, 420 360, 420 414" fill="none" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="580" y1="510" x2="645" y2="510" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <g transform="translate(70 635)">
+    <rect width="1060" height="52" rx="16" fill="#0f172a" opacity="0.78"/>
+    <text x="26" y="33" fill="#e2e8f0" font-family="Verdana, Geneva, sans-serif" font-size="16">Decision rule: speed ceiling first, oracle quality second, implementation only if both pass on the same target.</text>
+  </g>
+</svg>

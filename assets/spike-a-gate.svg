@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+  <title id="title">Final eager gate results</title>
+  <desc id="desc">Bar-style summary showing that the final vectorized eager experiment passed the active token fraction cap but failed decode improvement, value decode improvement, memory-context latency, and fidelity requirements.</desc>
+  <rect width="1400" height="720" fill="#fbf8f0"/>
+  <text x="700" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#172121">The Final Eager Test Passed The Budget, Not The Goal</text>
+  <text x="700" y="102" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#526467">Active fraction was capped, but value decode, memory latency, and fidelity missed the bar.</text>
+
+  <g font-family="Verdana, sans-serif" font-size="17" fill="#172121">
+    <text x="105" y="185" font-weight="700">Decode improvement</text>
+    <rect x="350" y="160" width="560" height="34" rx="17" fill="#eadfca"/>
+    <rect x="350" y="160" width="84" height="34" rx="17" fill="#d95d39"/>
+    <line x1="910" y1="152" x2="910" y2="202" stroke="#172121" stroke-width="3"/>
+    <text x="935" y="174">
+      <tspan x="935" dy="0">required 20% better</tspan>
+      <tspan x="935" dy="22">actual about 3% better</tspan>
+    </text>
+
+    <text x="105" y="295" font-weight="700">Value decode</text>
+    <rect x="350" y="270" width="560" height="34" rx="17" fill="#eadfca"/>
+    <rect x="350" y="270" width="560" height="34" rx="17" fill="#d95d39"/>
+    <text x="935" y="284">
+      <tspan x="935" dy="0">required 40% lower</tspan>
+      <tspan x="935" dy="22">actual about 120% worse</tspan>
+    </text>
+
+    <text x="105" y="405" font-weight="700">Memory context</text>
+    <rect x="350" y="380" width="560" height="34" rx="17" fill="#eadfca"/>
+    <rect x="350" y="380" width="560" height="34" rx="17" fill="#d95d39"/>
+    <text x="935" y="394">
+      <tspan x="935" dy="0">required 20% faster</tspan>
+      <tspan x="935" dy="22">actual about 25% slower</tspan>
+    </text>
+
+    <text x="105" y="515" font-weight="700">Active fraction</text>
+    <rect x="350" y="490" width="560" height="34" rx="17" fill="#eadfca"/>
+    <rect x="350" y="490" width="280" height="34" rx="17" fill="#58a47d"/>
+    <line x1="630" y1="482" x2="630" y2="532" stroke="#172121" stroke-width="3"/>
+    <text x="935" y="504">
+      <tspan x="935" dy="0">cap 0.25</tspan>
+      <tspan x="935" dy="22">configs stayed within cap</tspan>
+    </text>
+
+    <text x="105" y="625" font-weight="700">Fidelity</text>
+    <rect x="350" y="600" width="560" height="34" rx="17" fill="#eadfca"/>
+    <rect x="350" y="600" width="463" height="34" rx="17" fill="#d95d39"/>
+    <text x="935" y="614">
+      <tspan x="935" dy="0">material MSE regression</tspan>
+      <tspan x="935" dy="22">and top-k regression</tspan>
+    </text>
+  </g>
+
+  <text x="700" y="692" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#172121">Conclusion: freeze this eager compressed-attention family.</text>
+</svg>

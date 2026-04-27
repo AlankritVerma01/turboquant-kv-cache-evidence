@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Active chunk value approximation runtime blow-up</title>
+  <desc id="desc">A log-scale bar chart showing decode 2048 latency for the stable compressed-key baseline, exact recent/sink window, and active-chunk value approximation. The active-chunk value approximation is much slower.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff7e8"/>
+      <stop offset="100%" stop-color="#eef4f2"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1b2a2a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#172121">A Plausible Approximation Can Still Lose</text>
+  <text x="600" y="103" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#526467">Decode 2048 latency, shown on a log-style scale because one eager path blew up.</text>
+
+  <rect x="120" y="155" width="960" height="400" rx="24" fill="#fffdf8" filter="url(#shadow)"/>
+
+  <g font-family="Verdana, sans-serif" font-size="15" fill="#5b6668">
+    <line x1="210" y1="475" x2="1020" y2="475" stroke="#d7d0bf" stroke-width="2"/>
+    <text x="170" y="480" text-anchor="end">50 ms</text>
+    <line x1="210" y1="390" x2="1020" y2="390" stroke="#d7d0bf" stroke-width="2"/>
+    <text x="170" y="395" text-anchor="end">100 ms</text>
+    <line x1="210" y1="270" x2="1020" y2="270" stroke="#d7d0bf" stroke-width="2"/>
+    <text x="170" y="275" text-anchor="end">500 ms</text>
+    <line x1="210" y1="200" x2="1020" y2="200" stroke="#d7d0bf" stroke-width="2"/>
+    <text x="170" y="205" text-anchor="end">1000 ms</text>
+  </g>
+
+  <g font-family="Verdana, sans-serif" text-anchor="middle">
+    <rect x="275" y="466" width="150" height="9" rx="5" fill="#5ca886"/>
+    <text x="350" y="450" font-size="20" font-weight="700" fill="#172121">54.6 ms</text>
+    <text x="350" y="530" font-size="17" fill="#172121">stable compressed-key</text>
+    <text x="350" y="553" font-size="14" fill="#526467">baseline</text>
+
+    <rect x="525" y="453" width="150" height="22" rx="6" fill="#d9a441"/>
+    <text x="600" y="437" font-size="20" font-weight="700" fill="#172121">70.2 ms</text>
+    <text x="600" y="530" font-size="17" fill="#172121">exact recent/sink</text>
+    <text x="600" y="553" font-size="14" fill="#526467">value window</text>
+
+    <rect x="775" y="185" width="150" height="290" rx="10" fill="#d95d39"/>
+    <text x="850" y="168" font-size="20" font-weight="700" fill="#172121">1148.8 ms</text>
+    <text x="850" y="530" font-size="17" fill="#172121">active-chunk</text>
+    <text x="850" y="553" font-size="14" fill="#526467">value approximation</text>
+  </g>
+
+  <rect x="250" y="590" width="700" height="48" rx="18" fill="#172121"/>
+  <text x="600" y="621" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#fff7e8">The math was plausible. The eager runtime shape was not.</text>
+</svg>
